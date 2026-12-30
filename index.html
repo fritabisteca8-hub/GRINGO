@@ -1,351 +1,136 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Doces RS - Conheça nosso catálogo de doces, brigadeiros, chocolates e sobremesas.">
-<title>Doces RS | Doces e Sobremesas</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gringo's Doces: loja de doces, chocolates, biscoitos, bebidas e produtos de conveniência. Conheça a empresa e consulte o catálogo online.">
+<meta name="robots" content="index,follow">
+<title>Gringo's Doces | Doces, chocolates e conveniência</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: Arial, sans-serif;
-  background: #fffaf7;
-  color: #49332f;
-  line-height: 1.7;
-}
-
-header {
-  background: #542e38;
-  color: white;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.logo span { color: #f5b7c9; }
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 10px;
-  font-size: 14px;
-}
-
-.hero {
-  min-height: 440px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 70px 20px;
-  background: linear-gradient(135deg,#f5d9df,#fff0e8);
-}
-
-.hero-content { max-width: 750px; }
-
-.hero small {
-  letter-spacing: 4px;
-  color: #9b566b;
-}
-
-.hero h1 {
-  font-size: clamp(38px,6vw,65px);
-  line-height: 1.15;
-  margin: 20px 0;
-  color: #542e38;
-}
-
-.hero p {
-  font-size: 17px;
-  color: #684e49;
-}
-
-.button {
-  display: inline-block;
-  background: #8d4c61;
-  color: white;
-  padding: 13px 27px;
-  margin-top: 25px;
-  text-decoration: none;
-  border-radius: 30px;
-}
-
-.container {
-  max-width: 1100px;
-  margin: auto;
-  padding: 70px 22px;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 32px;
-  color: #713c4c;
-  margin-bottom: 15px;
-}
-
-.subtitle {
-  text-align: center;
-  color: #806b65;
-  margin-bottom: 35px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
-
-.card {
-  background: white;
-  border: 1px solid #f0dce0;
-  border-radius: 14px;
-  padding: 28px 22px;
-  text-align: center;
-  box-shadow: 0 5px 20px #713c4c0b;
-}
-
-.emoji {
-  font-size: 45px;
-  margin-bottom: 12px;
-}
-
-.card h3 {
-  color: #713c4c;
-  margin-bottom: 10px;
-}
-
-.card p {
-  font-size: 14px;
-  color: #78645e;
-}
-
-.about {
-  background: #f8e9e8;
-  text-align: center;
-}
-
-.about-content {
-  max-width: 780px;
-  margin: auto;
-}
-
-.about h2 {
-  font-size: 32px;
-  color: #713c4c;
-  margin-bottom: 20px;
-}
-
-.info-item {
-  padding: 22px 0;
-  border-bottom: 1px solid #eedbdc;
-}
-
-.info-item h3 {
-  color: #713c4c;
-  margin-bottom: 8px;
-}
-
-.contact {
-  background: #542e38;
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
-}
-
-.contact h2 {
-  font-size: 32px;
-  margin-bottom: 20px;
-}
-
-.contact p { margin: 7px 0; }
-
-footer {
-  background: #35232a;
-  color: #f9e9eb;
-  padding: 30px 15px;
-  text-align: center;
-  font-size: 13px;
-}
-
-footer a {
-  color: #f6c2d0;
-  margin: 5px;
-}
-
-@media(max-width:650px) {
-  header { justify-content: center; }
-  nav { text-align: center; }
-  nav a {
-    display: inline-block;
-    margin: 5px;
-  }
-  .container { padding: 50px 18px; }
-}
+:root{--bg:#fffaf5;--ink:#29231f;--muted:#70645b;--red:#a83228;--gold:#d7a84c;--line:#eadfd3;--cream:#f5eadb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:23px;letter-spacing:1px;text-decoration:none;color:var(--red)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:13px;color:#51463e}
+nav a:hover{color:var(--red)}
+.hero{background:linear-gradient(120deg,#3b211d,#7b2b22 65%,#a64b32);color:#fff;padding:90px 0;text-align:center}
+.kicker{text-transform:uppercase;letter-spacing:3px;font-size:11px;color:var(--gold);font-weight:bold}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.18;font-weight:normal}
+h1{font-size:clamp(40px,6vw,68px);max-width:850px;margin:16px auto}
+.hero p{max-width:680px;margin:0 auto 28px;color:#f5e9df}
+.btn{display:inline-block;padding:13px 22px;background:var(--gold);color:#2d211a;text-decoration:none;font-weight:bold;border-radius:3px;font-size:13px}
+.btn.dark{background:var(--ink);color:white}.btn:hover{filter:brightness(.94)}
+section{padding:68px 0;border-bottom:1px solid var(--line)}
+h2{font-size:36px;margin:8px 0 16px}h3{font-size:23px;margin:0 0 10px}
+p{margin:0 0 14px}.muted{color:var(--muted)}
+.head{max-width:720px;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card,.panel{background:#fff;border:1px solid var(--line);padding:24px}
+.card{min-height:170px}.num{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:bold;display:block;margin-bottom:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.info{padding:15px 0;border-bottom:1px solid var(--line)}.info:last-child{border:0}
+.label{display:block;text-transform:uppercase;letter-spacing:1px;font-size:11px;color:var(--muted);margin-bottom:4px}
+.notice{background:var(--cream);border-left:3px solid var(--gold);padding:17px 20px;font-size:14px}
+footer{background:#29231f;color:#fff;padding:42px 0}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer p,footer li{font-size:13px;color:#dfd3c8}footer ul{padding-left:18px}
+footer a{color:#fff}.copy{border-top:1px solid #5b4c43;margin-top:28px;padding-top:17px;font-size:12px;color:#cbbdb1}
+@media(max-width:760px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:66px 0}.grid,.two,.foot{grid-template-columns:1fr}section{padding:48px 0}h2{font-size:30px}}
 </style>
 </head>
-
 <body>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio">GRINGO'S DOCES</a>
+<nav aria-label="Navegação principal">
+<a href="#empresa">A empresa</a><a href="#produtos">Produtos</a><a href="#compras">Como comprar</a><a href="#privacidade">Privacidade</a><a href="#contato">Contato</a>
+</nav></div></header>
 
-<header>
-  <div class="logo">DOCES <span>RS</span></div>
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#catalogo">Catálogo</a>
-    <a href="#sobre">Sobre nós</a>
-    <a href="#informacoes">Informações</a>
-    <a href="#contato">Contato</a>
-  </nav>
-</header>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<span class="kicker">Gringo's Doces · São Paulo</span>
+<h1>Um mundo de sabores para descobrir.</h1>
+<p>Loja de doces, chocolates, biscoitos, bebidas, snacks e produtos de conveniência. Consulte nosso catálogo online para conhecer os itens disponíveis.</p>
+<a class="btn" href="https://www.gringosdoces.com.br/" target="_blank" rel="noopener">Acessar loja online</a>
+</div></section>
 
-<section class="hero" id="inicio">
-  <div class="hero-content">
-    <small>DOCES RS • DOCES E SOBREMESAS</small>
-    <h1>Um mundo de sabores e momentos especiais</h1>
-    <p>
-      Conheça nosso universo de doces, chocolates,
-      brigadeiros e sobremesas. Confira as opções
-      disponíveis e escolha seus sabores favoritos.
-    </p>
-    <a class="button" href="#catalogo">Conhecer catálogo</a>
-  </div>
-</section>
+<section id="empresa"><div class="wrap two">
+<div class="head"><span class="kicker">Quem somos</span><h2>Sobre a Gringo's Doces</h2>
+<p>A Gringo's Doces é o nome fantasia da M2LC Comércio de Doces e Salgados LTDA, empresa do comércio de produtos alimentícios. Sua loja apresenta categorias como chocolates, biscoitos, balas, bebidas, snacks e itens de conveniência.</p>
+<p>Nosso espaço online permite consultar produtos, descrições e condições de compra. A disponibilidade e os valores devem ser confirmados diretamente no catálogo e no checkout.</p>
+</div>
+<div class="panel"><h3>Identificação empresarial</h3>
+<div class="info"><span class="label">Razão social</span>M2LC Comércio de Doces e Salgados LTDA</div>
+<div class="info"><span class="label">Nome fantasia</span>Gringo's Doces</div>
+<div class="info"><span class="label">CNPJ</span>61.151.113/0001-82</div>
+<div class="info"><span class="label">Atividade principal</span>Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios</div>
+<div class="info"><span class="label">Endereço</span>Praça Sílvio Romero, 17, Tatuapé, São Paulo – SP, CEP 03323-000</div>
+</div></div></section>
 
-<section class="container" id="catalogo">
-  <h2 class="section-title">Nosso catálogo</h2>
-  <p class="subtitle">Conheça nossas categorias de produtos.</p>
+<section id="produtos"><div class="wrap">
+<div class="head"><span class="kicker">Nosso catálogo</span><h2>Produtos e categorias</h2>
+<p class="muted">Consulte a loja online para verificar descrição, marca, tamanho, preço e disponibilidade de cada item.</p></div>
+<div class="grid">
+<article class="card"><span class="num">01 · CHOCOLATES</span><h3>Chocolates e confeitos</h3><p class="muted">Opções de chocolates, bombons e confeitos de diferentes marcas e sabores.</p></article>
+<article class="card"><span class="num">02 · BISCOITOS</span><h3>Biscoitos e snacks</h3><p class="muted">Biscoitos, wafers, salgadinhos e outros snacks disponíveis no catálogo.</p></article>
+<article class="card"><span class="num">03 · BEBIDAS</span><h3>Bebidas</h3><p class="muted">Consulte as opções de bebidas e suas respectivas apresentações na loja.</p></article>
+<article class="card"><span class="num">04 · DOCES</span><h3>Balas e guloseimas</h3><p class="muted">Balas, doces e produtos para quem procura diferentes sabores.</p></article>
+<article class="card"><span class="num">05 · CONVENIÊNCIA</span><h3>Produtos variados</h3><p class="muted">Itens de conveniência e produtos alimentícios conforme disponibilidade.</p></article>
+<article class="card"><span class="num">06 · NOVIDADES</span><h3>Lançamentos e ofertas</h3><p class="muted">Novidades e promoções são divulgadas no catálogo online quando disponíveis.</p></article>
+</div>
+<p style="margin-top:24px"><a class="btn dark" href="https://www.gringosdoces.com.br/" target="_blank" rel="noopener">Ver produtos, preços e disponibilidade</a></p>
+</div></section>
 
-  <div class="grid">
+<section id="compras"><div class="wrap">
+<div class="head"><span class="kicker">Informações ao consumidor</span><h2>Como comprar</h2>
+<p>Para consultar e adquirir produtos, acesse a loja online. Leia a descrição do item escolhido e confira todas as informações apresentadas antes de concluir o pedido.</p></div>
+<div class="two">
+<article class="panel"><h3>Preços e pagamento</h3><p>Os preços, descontos e meios de pagamento válidos são os exibidos na página do produto e na etapa de finalização. Confira o resumo e o valor total antes de confirmar.</p></article>
+<article class="panel"><h3>Entrega e frete</h3><p>As opções de entrega, os custos e os prazos estimados devem ser consultados no checkout, de acordo com o endereço informado e as condições disponíveis para o pedido.</p></article>
+<article class="panel"><h3>Trocas, devoluções e cancelamentos</h3><p>Para solicitar suporte sobre troca, devolução ou cancelamento, entre em contato pelos canais de atendimento. As solicitações são tratadas conforme a legislação aplicável e as condições da compra.</p></article>
+<article class="panel"><h3>Atendimento sobre pedidos</h3><p>Em caso de dúvida sobre um produto ou pedido, entre em contato com a equipe de atendimento. Se já realizou uma compra, informe os dados do pedido necessários para localizar a solicitação.</p></article>
+</div>
+<p class="notice" style="margin-top:22px"><strong>Importante:</strong> as condições específicas de pagamento, entrega, troca e devolução devem estar descritas e atualizadas também na loja virtual e no checkout. Esta página não substitui as condições efetivamente oferecidas ao consumidor.</p>
+</div></section>
 
-    <article class="card">
-      <div class="emoji">🍫</div>
-      <h3>Brigadeiros</h3>
-      <p>Docinhos de chocolate em diferentes sabores e apresentações.</p>
-    </article>
+<section id="privacidade"><div class="wrap">
+<span class="kicker">Proteção de dados</span><h2>Política de Privacidade</h2>
+<p>Esta seção apresenta informações gerais sobre o tratamento de dados pessoais no contexto da navegação, do contato e das compras na Gringo's Doces.</p>
+<h3>Dados tratados</h3><p>Conforme a interação, podem ser tratados dados de identificação e contato, endereço de entrega, informações necessárias ao processamento do pedido e mensagens enviadas ao atendimento.</p>
+<h3>Finalidades</h3><p>Os dados podem ser utilizados para atender solicitações, processar e acompanhar pedidos, organizar entregas, prestar suporte e cumprir obrigações legais aplicáveis.</p>
+<h3>Compartilhamento</h3><p>Quando necessário para realizar a operação, dados pertinentes podem ser tratados por prestadores envolvidos no funcionamento da loja, processamento de pagamentos, hospedagem e entrega, conforme suas funções.</p>
+<h3>Segurança e direitos</h3><p>A empresa deve adotar medidas razoáveis de segurança e limitar o acesso aos dados conforme a necessidade. O titular pode solicitar informações e exercer os direitos previstos na Lei Geral de Proteção de Dados (LGPD), observadas as hipóteses legais.</p>
+<h3>Contato sobre privacidade</h3><p>Para dúvidas sobre dados pessoais, utilize <a href="mailto:comercial@gringosdoces.com.br">comercial@gringosdoces.com.br</a>.</p>
+<p class="muted"><small>Esta política deve ser conferida e complementada pela empresa para refletir os dados realmente coletados, os fornecedores utilizados, os prazos de retenção e os canais efetivos para solicitações LGPD.</small></p>
+</div></section>
 
-    <article class="card">
-      <div class="emoji">🍰</div>
-      <h3>Bolos e sobremesas</h3>
-      <p>Opções de sobremesas para diferentes ocasiões.</p>
-    </article>
+<section id="termos"><div class="wrap">
+<span class="kicker">Condições de utilização</span><h2>Termos e Condições</h2>
+<p>As informações de produtos, preços, disponibilidade e condições comerciais são apresentadas na loja online e podem variar conforme o item e o estoque. O consumidor deve revisar os dados do pedido antes de concluir a compra.</p>
+<p>A confirmação de pedidos e pagamentos depende dos procedimentos e validações da plataforma de comércio eletrônico e dos meios de pagamento disponíveis. Em caso de dúvida ou divergência, entre em contato com o atendimento.</p>
+</div></section>
 
-    <article class="card">
-      <div class="emoji">🧁</div>
-      <h3>Doces especiais</h3>
-      <p>Variedade de doces para compartilhar e presentear.</p>
-    </article>
+<section id="contato"><div class="wrap two">
+<div class="head"><span class="kicker">Fale conosco</span><h2>Atendimento Gringo's Doces</h2>
+<p>Entre em contato para esclarecer dúvidas sobre produtos, pedidos e informações da loja.</p>
+<a class="btn dark" href="https://wa.me/5511930229212" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+</div>
+<div class="panel">
+<div class="info"><span class="label">Telefone / WhatsApp</span><a href="tel:+5511930229212">(11) 93022-9212</a></div>
+<div class="info"><span class="label">E-mail</span><a href="mailto:comercial@gringosdoces.com.br">comercial@gringosdoces.com.br</a></div>
+<div class="info"><span class="label">Endereço</span>Praça Sílvio Romero, 17, Tatuapé, São Paulo – SP, CEP 03323-000</div>
+<div class="info"><span class="label">Loja online</span><a href="https://www.gringosdoces.com.br/" target="_blank" rel="noopener">www.gringosdoces.com.br</a></div>
+</div></div></section>
+</main>
 
-    <article class="card">
-      <div class="emoji">🍬</div>
-      <h3>Chocolates</h3>
-      <p>Conheça nossas opções de produtos à base de chocolate.</p>
-    </article>
-
-  </div>
-</section>
-
-<section class="about" id="sobre">
-  <div class="container about-content">
-    <h2>Sobre a Doces RS</h2>
-    <p>
-      A Doces RS é uma marca voltada ao segmento
-      de doces e sobremesas.
-    </p>
-    <br>
-    <p>
-      Nossa proposta é oferecer uma experiência
-      de compra transparente, com informações claras
-      sobre produtos, disponibilidade e condições comerciais.
-    </p>
-  </div>
-</section>
-
-<section class="container" id="informacoes">
-  <h2 class="section-title">Informações importantes</h2>
-  <p class="subtitle">
-    Transparência em todas as etapas da compra.
-  </p>
-
-  <div class="info-item">
-    <h3>Pedidos e disponibilidade</h3>
-    <p>
-      Consulte os produtos disponíveis, quantidades
-      e valores antes de confirmar seu pedido.
-    </p>
-  </div>
-
-  <div class="info-item">
-    <h3>Pagamento</h3>
-    <p>
-      As formas de pagamento aceitas e as condições
-      comerciais são informadas antes da finalização.
-    </p>
-  </div>
-
-  <div class="info-item">
-    <h3>Entregas</h3>
-    <p>
-      Consulte as regiões atendidas, prazos e
-      eventuais custos de entrega.
-    </p>
-  </div>
-
-  <div class="info-item">
-    <h3>Trocas e reembolsos</h3>
-    <p>
-      As solicitações relacionadas aos pedidos serão
-      tratadas conforme a legislação aplicável e
-      os direitos do consumidor.
-    </p>
-  </div>
-
-  <div class="info-item">
-    <h3>Privacidade</h3>
-    <p>
-      Os dados pessoais fornecidos pelos clientes
-      devem ser tratados conforme a LGPD.
-    </p>
-  </div>
-</section>
-
-<section class="contact" id="contato">
-  <h2>Fale com a Doces RS</h2>
-  <p>Entre em contato para informações sobre produtos e atendimento.</p>
-
-  <br>
-
-  <p><strong>Marca:</strong> Doces RS</p>
-  <p><strong>E-mail:</strong> [E-mail comercial verdadeiro]</p>
-  <p><strong>Telefone:</strong> [Telefone comercial verdadeiro]</p>
-  <p><strong>Endereço:</strong> [Endereço comercial verdadeiro]</p>
-  <p><strong>Responsável empresarial:</strong> [Razão social verdadeira]</p>
-  <p><strong>CNPJ:</strong> [CNPJ da empresa responsável pela Doces RS]</p>
-</section>
-
-<footer>
-  <p>© 2026 Doces RS - Todos os direitos reservados.</p>
-  <br>
-  <a href="privacidade.html">Política de Privacidade</a> |
-  <a href="termos.html">Termos de Uso</a> |
-  <a href="trocas.html">Trocas e Reembolsos</a>
-</footer>
-
-</body>
-</html>
+<footer><div class="wrap">
+<div class="foot">
+<div><h3 style="color:#fff">GRINGO'S DOCES</h3><p>Doces, chocolates, biscoitos, bebidas, snacks e produtos de conveniência.</p></div>
+<div><strong>Institucional</strong><ul><li><a href="#empresa">Quem somos</a></li><li><a href="#compras">Como comprar</a></li><li><a href="#privacidade">Política de Privacidade</a></li><li><a href="#termos">Termos e Condições</a></li></ul></div>
+<div><strong>Dados da empresa</strong><p>M2LC Comércio de Doces e Salgados LTDA<br>CNPJ: 61.151.113/0001-82<br>Praça Sílvio Romero, 17, Tatuapé<br>São Paulo – SP, CEP 03323-000</p><p>(11) 93022-9212<br>comercial@gringosdoces.com.br</p></div>
+</div>
+<div class="copy">© <span id="year">2026</span> M2LC Comércio de Doces e Salgados LTDA. Todos os direitos reservados.</div>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
