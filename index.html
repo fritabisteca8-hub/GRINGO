@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Doces RS - Conheça nosso catálogo de doces, brigadeiros, chocolates e sobremesas.">
+<title>Doces RS | Doces e Sobremesas</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf7;
+  color: #49332f;
+  line-height: 1.7;
+}
+
+header {
+  background: #542e38;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo span { color: #f5b7c9; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg,#f5d9df,#fff0e8);
+}
+
+.hero-content { max-width: 750px; }
+
+.hero small {
+  letter-spacing: 4px;
+  color: #9b566b;
+}
+
+.hero h1 {
+  font-size: clamp(38px,6vw,65px);
+  line-height: 1.15;
+  margin: 20px 0;
+  color: #542e38;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #684e49;
+}
+
+.button {
+  display: inline-block;
+  background: #8d4c61;
+  color: white;
+  padding: 13px 27px;
+  margin-top: 25px;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 22px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #713c4c;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #806b65;
+  margin-bottom: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #f0dce0;
+  border-radius: 14px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 5px 20px #713c4c0b;
+}
+
+.emoji {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #713c4c;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #78645e;
+}
+
+.about {
+  background: #f8e9e8;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 780px;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 32px;
+  color: #713c4c;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #eedbdc;
+}
+
+.info-item h3 {
+  color: #713c4c;
+  margin-bottom: 8px;
+}
+
+.contact {
+  background: #542e38;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.contact p { margin: 7px 0; }
+
+footer {
+  background: #35232a;
+  color: #f9e9eb;
+  padding: 30px 15px;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer a {
+  color: #f6c2d0;
+  margin: 5px;
+}
+
+@media(max-width:650px) {
+  header { justify-content: center; }
+  nav { text-align: center; }
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+  .container { padding: 50px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DOCES <span>RS</span></div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#informacoes">Informações</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <small>DOCES RS • DOCES E SOBREMESAS</small>
+    <h1>Um mundo de sabores e momentos especiais</h1>
+    <p>
+      Conheça nosso universo de doces, chocolates,
+      brigadeiros e sobremesas. Confira as opções
+      disponíveis e escolha seus sabores favoritos.
+    </p>
+    <a class="button" href="#catalogo">Conhecer catálogo</a>
+  </div>
+</section>
+
+<section class="container" id="catalogo">
+  <h2 class="section-title">Nosso catálogo</h2>
+  <p class="subtitle">Conheça nossas categorias de produtos.</p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="emoji">🍫</div>
+      <h3>Brigadeiros</h3>
+      <p>Docinhos de chocolate em diferentes sabores e apresentações.</p>
+    </article>
+
+    <article class="card">
+      <div class="emoji">🍰</div>
+      <h3>Bolos e sobremesas</h3>
+      <p>Opções de sobremesas para diferentes ocasiões.</p>
+    </article>
+
+    <article class="card">
+      <div class="emoji">🧁</div>
+      <h3>Doces especiais</h3>
+      <p>Variedade de doces para compartilhar e presentear.</p>
+    </article>
+
+    <article class="card">
+      <div class="emoji">🍬</div>
+      <h3>Chocolates</h3>
+      <p>Conheça nossas opções de produtos à base de chocolate.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="container about-content">
+    <h2>Sobre a Doces RS</h2>
+    <p>
+      A Doces RS é uma marca voltada ao segmento
+      de doces e sobremesas.
+    </p>
+    <br>
+    <p>
+      Nossa proposta é oferecer uma experiência
+      de compra transparente, com informações claras
+      sobre produtos, disponibilidade e condições comerciais.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="informacoes">
+  <h2 class="section-title">Informações importantes</h2>
+  <p class="subtitle">
+    Transparência em todas as etapas da compra.
+  </p>
+
+  <div class="info-item">
+    <h3>Pedidos e disponibilidade</h3>
+    <p>
+      Consulte os produtos disponíveis, quantidades
+      e valores antes de confirmar seu pedido.
+    </p>
+  </div>
+
+  <div class="info-item">
+    <h3>Pagamento</h3>
+    <p>
+      As formas de pagamento aceitas e as condições
+      comerciais são informadas antes da finalização.
+    </p>
+  </div>
+
+  <div class="info-item">
+    <h3>Entregas</h3>
+    <p>
+      Consulte as regiões atendidas, prazos e
+      eventuais custos de entrega.
+    </p>
+  </div>
+
+  <div class="info-item">
+    <h3>Trocas e reembolsos</h3>
+    <p>
+      As solicitações relacionadas aos pedidos serão
+      tratadas conforme a legislação aplicável e
+      os direitos do consumidor.
+    </p>
+  </div>
+
+  <div class="info-item">
+    <h3>Privacidade</h3>
+    <p>
+      Os dados pessoais fornecidos pelos clientes
+      devem ser tratados conforme a LGPD.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <h2>Fale com a Doces RS</h2>
+  <p>Entre em contato para informações sobre produtos e atendimento.</p>
+
+  <br>
+
+  <p><strong>Marca:</strong> Doces RS</p>
+  <p><strong>E-mail:</strong> [E-mail comercial verdadeiro]</p>
+  <p><strong>Telefone:</strong> [Telefone comercial verdadeiro]</p>
+  <p><strong>Endereço:</strong> [Endereço comercial verdadeiro]</p>
+  <p><strong>Responsável empresarial:</strong> [Razão social verdadeira]</p>
+  <p><strong>CNPJ:</strong> [CNPJ da empresa responsável pela Doces RS]</p>
+</section>
+
+<footer>
+  <p>© 2026 Doces RS - Todos os direitos reservados.</p>
+  <br>
+  <a href="privacidade.html">Política de Privacidade</a> |
+  <a href="termos.html">Termos de Uso</a> |
+  <a href="trocas.html">Trocas e Reembolsos</a>
+</footer>
+
+</body>
+</html>
